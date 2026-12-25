@@ -1,30 +1,4 @@
-# Top 15 Python Interview Questions (Fresher Edition)
 
-Crisp, spoken-style answers ready for 4th-year placement interviews. Say the quoted answer out loud — it stays concise, accurate, and covers the key points interviewers listen for.
-
----
-
-## Overview
-
-| # | Category | Question |
-|---:|---|---|
-| 1 | Data Types | Difference between `list`, `tuple`, `set`, and `dict` |
-| 2 | Data Types | Mutable vs immutable data types with examples |
-| 3 | Data Types | Difference between `==` and `is` |
-| 4 | Data Types | Shallow copy vs deep copy |
-| 5 | Basics | Compiled or interpreted & how Python executes code internally |
-| 6 | Functions | `*args` and `**kwargs` and when to use them |
-| 7 | Functions | Decorators with a real-world use case |
-| 8 | Functions | Generators & difference between `yield` and `return` |
-| 9 | Functions | List comprehensions and lambda functions |
-| 10 | Concurrency | Global Interpreter Lock (GIL) and how it affects multithreading |
-| 11 | Concurrency | Multithreading vs multiprocessing |
-| 12 | OOPs | Purpose of `self` and `__init__` |
-| 13 | OOPs | Difference between `__str__` and `__repr__` |
-| 14 | Exceptions | How `try`, `except`, `else`, and `finally` work |
-| 15 | Basics | Memory management and garbage collection in Python |
-
----
 
 ## Data Types & Copying
 
